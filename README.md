@@ -1,2 +1,5 @@
 # verify-network-delivery
-Agent skill: verify proxy/tunnel/node delivery with real tasks and fresh re-tests on the actual client path, not probes alone
+
+通用经验：代理/隧道/节点交付要用真实任务和交付时新鲜复验，不能只靠探针。
+
+内容见 `SKILL.md`。本包不含任何密钥、账号、机器 ID 或舰队内部地址。

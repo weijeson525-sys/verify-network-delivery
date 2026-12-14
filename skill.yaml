@@ -1,0 +1,4 @@
+name: verify_network_delivery
+title: Verify Network Delivery
+description: Verify a proxy, tunnel or node with a real task and a fresh delivery check before you present it to the user.
+category: Work and knowledge
